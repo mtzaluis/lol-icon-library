@@ -1,0 +1,56 @@
+{
+  "6655": {
+    "item_id": "6655",
+    "slug": "ludens_echo",
+    "filename": "6655_ludens_echo.png",
+    "size": "24x24"
+  },
+  "3020": {
+    "item_id": "3020",
+    "slug": "sorcerers_shoes",
+    "filename": "3020_sorcerers_shoes.png",
+    "size": "24x24"
+  },
+  "3100": {
+    "item_id": "3100",
+    "slug": "lich_bane",
+    "filename": "3100_lich_bane.png",
+    "size": "24x24"
+  },
+  "4646": {
+    "item_id": "4646",
+    "slug": "stormsurge",
+    "filename": "4646_stormsurge.png",
+    "size": "24x24"
+  },
+  "4645": {
+    "item_id": "4645",
+    "slug": "shadowflame",
+    "filename": "4645_shadowflame.png",
+    "size": "24x24"
+  },
+  "3089": {
+    "item_id": "3089",
+    "slug": "rabadons_deathcap",
+    "filename": "3089_rabadons_deathcap.png",
+    "size": "24x24"
+  },
+  "3040": {
+    "item_id": "3040",
+    "slug": "seraphs_embrace",
+    "filename": "3040_seraphs_embrace.png",
+    "size": "24x24"
+  },
+  "3135": {
+    "item_id": "3135",
+    "slug": "void_staff",
+    "filename": "3135_void_staff.png",
+    "size": "24x24"
+  },
+  "3871": {
+    "item_id": "3871",
+    "slug": "zazzaks_realmspike",
+    "filename": "3871_zazzaks_realmspike.png",
+    "size": "24x24"
+  }
+}
